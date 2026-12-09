@@ -1,0 +1,6 @@
+[submodule "2019"]
+	path = 2019
+	url = https://github.com/eaglerock1337/aoc2019
+[submodule "2022"]
+	path = 2022
+	url = https://github.com/eaglerock1337/aoc2022
